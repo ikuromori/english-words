@@ -4,3 +4,4 @@
 
 | 日付 | 範囲 | 正解 | 間違えた語 | 次の復習日 |
 |---|---|---|---|---|
+| 2026-12-25 | deter, sway, fulfill, irrational, cemetery | 3/5 | irrational, cemetery | 2026-12-26 |
