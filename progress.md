@@ -12,10 +12,11 @@
 | 2026-12-29 | deter, sway, cemetery, descend, resumption, affirm, authentic（復習） | 4/7（ヒントありを含む） | deter, resumption, affirm | 2026-12-30（正解の4語は 2027-01-01） |
 | 2026-12-29 | supreme, compress（新規） | 0/2 | supreme, compress | 2026-12-30 |
 | 2026-12-29 | 上の9語の例文（日本語→英語、ヒントあり） | 6/9 | deter（出てこず）, sway（is が入った）, resumption（next week を next Monday） | 2026-12-30 |
+| 2026-12-29 | amend, mythical, thorn, forthcoming, flush（新規、一部ヒントあり） | 2/5 | amend, mythical, forthcoming | 2026-12-30 |
 
 ## 次に進む語
 
-- 新しい範囲: 0621-0640 の ✏️ の14語（amend から）
+- 新しい範囲: 0621-0640 の ✏️ の残り9語（agreeable から）
 - そのあと: 0636-0700（斜線なし。ノートは作成済み）
 - 0601-0620 の ✏️ は一通り出題済み。斜線なしの6語は未出題
 
@@ -38,6 +39,9 @@
 - resumption: assumption（思い込み）と混同。scheduled の後ろは of ではなく for
 - affirm: 過去形のときは後ろも would。The CEO affirmed that the plan would continue.
 - compress: 「畳む」と答えた。正しくは「圧縮する」
+- mythical: a を忘れない。The dragon is **a** mythical animal.
+- excited / exciting: 自分の気持ちは excited。excited **about** 〜（for ではない）
+- 発音: thorn（sun / fawn に聞こえた）、flush（brush に聞こえた）、book（back に聞こえた）
 
 ## 合っていた勉強法（音声で、歩きながら）
 
@@ -45,3 +49,5 @@
 2. 例文を聞いて声に出す
 3. 日本語から英語に直す
 4. 最後に、出てきた例文をまとめて日本語から英語に直す
+
+進める速さ: 一度に1つだけ。例文を読んだら一回区切り、次の単語はそのあとに出す（2026-12-29 の希望）
