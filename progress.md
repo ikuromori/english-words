@@ -8,3 +8,27 @@
 | 2026-12-25 | cemetery, irrational（再テスト）, enchant, impaired, descend | 5/5 | なし（enchant, impaired, descend は定着が弱め） | 2026-12-26 |
 | 2026-12-28 | cemetery, descend, deter, sway（復習） | 0/4 | cemetery, descend, deter, sway | 2026-12-29 |
 | 2026-12-28 | irrational, enchant, impaired, fulfill（復習） | 4/4 | なし | 2026-12-31 |
+| 2026-12-28 | resumption, affirm, authentic, instantaneously（新規） | 1/4 | resumption, affirm, authentic | 2026-12-29 |
+
+## 次に進む語
+
+supreme, compress（2026-12-28 は時間切れで未出題）
+
+## つまずいた点（2026-12-28）
+
+- cemetery: the を忘れない。visit the cemetery / go to the cemetery
+- impaired: has ではなく was。His vision was impaired after the accident.
+- descend: 受け身にしない。The airplane descended.
+- deter: determine（決める）と混同。The rain deterred us from going out.
+- fulfill: 後ろは名詞。She fulfilled her dream of becoming a doctor.
+- resumption: be scheduled **for** 〜。The resumption of construction is scheduled for next week.
+- affirm: 直後に動詞は置けない。The CEO affirmed that he would continue the plan.
+- authentic: natural（自然の）と混同。一般的な話なら the は不要。I would like to eat authentic Japanese food.
+- instantaneously: 意味は言えた。発音は -ta- を強く読む
+
+## 合っていた勉強法（音声で、歩きながら）
+
+1. 1語ずつ意味を答える
+2. 例文を聞いて声に出す
+3. 日本語から英語に直す
+4. 最後に、出てきた例文をまとめて日本語から英語に直す
