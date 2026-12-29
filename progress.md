@@ -11,6 +11,7 @@
 | 2026-12-28 | resumption, affirm, authentic, instantaneously（新規） | 1/4 | resumption, affirm, authentic | 2026-12-29 |
 | 2026-12-29 | deter, sway, cemetery, descend, resumption, affirm, authentic（復習） | 4/7（ヒントありを含む） | deter, resumption, affirm | 2026-12-30（正解の4語は 2027-01-01） |
 | 2026-12-29 | supreme, compress（新規） | 0/2 | supreme, compress | 2026-12-30 |
+| 2026-12-29 | 上の9語の例文（日本語→英語、ヒントあり） | 6/9 | deter（出てこず）, sway（is が入った）, resumption（next week を next Monday） | 2026-12-30 |
 
 ## 次に進む語
 
