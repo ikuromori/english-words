@@ -14,13 +14,12 @@
 | 2026-12-29 | 上の9語の例文（日本語→英語、ヒントあり） | 6/9 | deter（出てこず）, sway（is が入った）, resumption（next week を next Monday） | 2026-12-30 |
 | 2026-12-29 | amend, mythical, thorn, forthcoming, flush（新規、一部ヒントあり） | 2/5 | amend, mythical, forthcoming | 2026-12-30 |
 | 2026-12-30 | agreeable, palpable, stern, evasive, germ（新規、練習直後の確認） | 5/5 | なし | 2026-12-31 |
+| 2026-12-30 | optimal, upright, amicable, ardent, distress（新規、練習直後の確認） | 2/5（2回目で全部言えた） | optimal, amicable, ardent | 2026-12-31 |
+| 2026-12-30 | coincide, disseminate, circulation, genuine（新規、練習直後の確認） | 3/4（2回目で全部言えた） | circulation | 2026-12-31 |
 
 ## 次に進む語
 
-- 新しい範囲: 0632-0640 の9語（optimal から、5語ずつ）。振り分け済みで、全部「練習する」
-  - 惜しかった語: agreeable（賛同できる）, stern（頑固な）
-  - 混同した語: germ（gene 遺伝子）, evasive（反抗的な）, circulation（temperature 体温）
-- そのあと: 0641-0700（斜線なし。ノートは作成済み）
+- 新しい範囲: 0641-0700（まず振り分けから。ノートは作成済み）
 - 0601-0620 の ✏️ は一通り出題済み。斜線なしの6語は未出題
 
 ## つまずいた点（2026-12-28）
@@ -46,6 +45,14 @@
 - excited / exciting: 自分の気持ちは excited。excited **about** 〜（for ではない）
 - 発音: thorn（sun / fawn に聞こえた）、flush（brush に聞こえた）、book（back に聞こえた）
 
+## つまずいた点（2026-12-30）
+
+- 三単現の s: The website disseminate**s** / Exercise improve**s**
+- palpable: tension（緊張感）と attention（注意）を混同
+- ardent: urgent（緊急の）と混同。文 She is an ardent **fan** of jazz. は fan が prime に聞こえ、言い切れていない
+- distress: The news **caused** her great distress. は caused が言いにくい
+- circulation: 「普及する」と答えた。それは disseminate のほう
+
 ## 合っていた勉強法（音声で、歩きながら）
 
 1. 1語ずつ意味を答える
@@ -58,3 +65,5 @@
 振り分けのやり方: 1語ずつ「わかる・わからない」だけをテンポよく聞く。解説はなし、記録は最後に一回だけ
 
 例文は英語だけを出す。日本語訳は付けない（2026-12-30 の希望）
+
+ほめ言葉は入れず、短くテンポよく進める。新しい語はスペルも言う（2026-12-30 の希望）
