@@ -9,10 +9,12 @@
 | 2026-12-28 | cemetery, descend, deter, sway（復習） | 0/4 | cemetery, descend, deter, sway | 2026-12-29 |
 | 2026-12-28 | irrational, enchant, impaired, fulfill（復習） | 4/4 | なし | 2026-12-31 |
 | 2026-12-28 | resumption, affirm, authentic, instantaneously（新規） | 1/4 | resumption, affirm, authentic | 2026-12-29 |
+| 2026-12-29 | deter, sway, cemetery, descend, resumption, affirm, authentic（復習） | 4/7（ヒントありを含む） | deter, resumption, affirm | 2026-12-30（正解の4語は 2027-01-01） |
+| 2026-12-29 | supreme, compress（新規） | 0/2 | supreme, compress | 2026-12-30 |
 
 ## 次に進む語
 
-supreme, compress（2026-12-28 は時間切れで未出題）
+0601-0620 の ✏️ の語は一通り出題済み。次は新しい範囲
 
 ## つまずいた点（2026-12-28）
 
@@ -25,6 +27,14 @@ supreme, compress（2026-12-28 は時間切れで未出題）
 - affirm: 直後に動詞は置けない。The CEO affirmed that he would continue the plan.
 - authentic: natural（自然の）と混同。一般的な話なら the は不要。I would like to eat authentic Japanese food.
 - instantaneously: 意味は言えた。発音は -ta- を強く読む
+
+## つまずいた点（2026-12-29）
+
+- the が抜けやすい: the cemetery / the Supreme Court はかたまりで覚える
+- deter: deter 人 **from** 〜ing の from
+- resumption: assumption（思い込み）と混同。scheduled の後ろは of ではなく for
+- affirm: 過去形のときは後ろも would。The CEO affirmed that the plan would continue.
+- compress: 「畳む」と答えた。正しくは「圧縮する」
 
 ## 合っていた勉強法（音声で、歩きながら）
 
