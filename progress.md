@@ -16,9 +16,11 @@
 | 2026-12-30 | agreeable, palpable, stern, evasive, germ（新規、練習直後の確認） | 5/5 | なし | 2026-12-31 |
 | 2026-12-30 | optimal, upright, amicable, ardent, distress（新規、練習直後の確認） | 2/5（2回目で全部言えた） | optimal, amicable, ardent | 2026-12-31 |
 | 2026-12-30 | coincide, disseminate, circulation, genuine（新規、練習直後の確認） | 3/4（2回目で全部言えた） | circulation | 2026-12-31 |
+| 2026-12-31 | deter, sway, resumption, affirm, supreme, compress, amend, mythical, forthcoming（復習） | 7/9 | amend（2回目で言えた）, mythical | 2027-01-01（正解の7語は 2027-01-03） |
 
 ## 次に進む語
 
+- 最初にやる復習: 0627-0640 の14語（12/31 の予定だったが未実施）と amend, mythical
 - 新しい範囲: 0641-0700（まず振り分けから。ノートは作成済み）
 - 0601-0620 の ✏️ は一通り出題済み。斜線なしの6語は未出題
 
@@ -53,6 +55,14 @@
 - distress: The news **caused** her great distress. は caused が言いにくい
 - circulation: 「普及する」と答えた。それは disseminate のほう
 
+## つまずいた点（2026-12-31）
+
+- mythical（神話の）を mystical（神秘的な）と混同。2回続けて「神秘的な」と答えた。a mythical animal の a も抜けやすい
+- sway: in the window ではなく in the **wind**
+- resumption: of **construction**（contrast と言った）
+- compress: compressify とは言わない。before **sending** it
+- forthcoming: excited in ではなく excited **about**
+
 ## 合っていた勉強法（音声で、歩きながら）
 
 1. 1語ずつ意味を答える
@@ -67,3 +77,5 @@
 例文は英語だけを出す。日本語訳は付けない（2026-12-30 の希望）
 
 ほめ言葉は入れず、短くテンポよく進める。新しい語はスペルも言う（2026-12-30 の希望）
+
+復習では、意味を答えたあとに日本語の例文を出し、英語に直す（2026-12-31 の希望）
