@@ -17,10 +17,11 @@
 | 2026-12-30 | optimal, upright, amicable, ardent, distress（新規、練習直後の確認） | 2/5（2回目で全部言えた） | optimal, amicable, ardent | 2026-12-31 |
 | 2026-12-30 | coincide, disseminate, circulation, genuine（新規、練習直後の確認） | 3/4（2回目で全部言えた） | circulation | 2026-12-31 |
 | 2026-12-31 | deter, sway, resumption, affirm, supreme, compress, amend, mythical, forthcoming（復習） | 7/9 | amend（2回目で言えた）, mythical | 2027-01-01（正解の7語は 2027-01-03） |
+| 2027-01-01 | amend, mythical（復習） | 2/2 | なし | 2027-01-04 |
+| 2027-01-01 | 0627-0640 の14語（復習、意味） | 14/14（amicable, ardent, disseminate はヒントあり） | なし（例文は amicable, evasive, coincide, genuine が弱い） | 2027-01-04 |
 
 ## 次に進む語
 
-- 最初にやる復習: 0627-0640 の14語（12/31 の予定だったが未実施）と amend, mythical
 - 新しい範囲: 0641-0700（まず振り分けから。ノートは作成済み）
 - 0601-0620 の ✏️ は一通り出題済み。斜線なしの6語は未出題
 
@@ -62,6 +63,15 @@
 - resumption: of **construction**（contrast と言った）
 - compress: compressify とは言わない。before **sending** it
 - forthcoming: excited in ではなく excited **about**
+
+## つまずいた点（2027-01-01）
+
+- evasive と invasive（侵入的な）を混同
+- an の付け忘れ: She is **an** ardent fan **of** jazz.
+- stern: My father **had** a stern look on his face.
+- amicable: uncomfortable（不快な）と言った。They reached an amicable agreement.
+- coincide: was は不要。My trip coincide**d** with **the** festival.
+- genuine: He showed genuine interest in my story. が言えなかった
 
 ## 合っていた勉強法（音声で、歩きながら）
 
